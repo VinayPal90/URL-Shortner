@@ -11,7 +11,7 @@ function App() {
   const handleSubmit=()=>{
     //console.log(originalUrl)
     // backend me originalUrl bhejne k liye aur response lene k liye..
-    axios.post('http://localhost:3000/api/short',{originalUrl})
+    axios.post('https://url-shortner-l69i.onrender.com/api/short',{originalUrl})
     .then((res)=>{
       setShortUrl(res.data)
  //res.data.url.shortUrl, 
