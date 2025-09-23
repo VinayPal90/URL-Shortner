@@ -11,7 +11,7 @@ function App() {
   const handleSubmit=()=>{
     //console.log(originalUrl)
     // backend me originalUrl bhejne k liye aur response lene k liye..
-    axios.post('https://url-shortner-backend-yufk.onrender.com/api/short',{originalUrl})
+    axios.post('https://url-shortner-backend-virid.vercel.app/api/short',{originalUrl})
     .then((res)=>{
       setShortUrl(res.data)
  //res.data.url.shortUrl, 
